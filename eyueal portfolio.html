@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eyueal Ayalew | Portfolio</title>
+    <link rel="stylesheet" href="pixie.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Eyueal.</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-intro">Hi, I'm</p>
+                <h1 class="hero-name">Eyueal Ayalew</h1>
+                <h2 class="hero-role">Frontend Developer & Creative Artist</h2>
+                <p class="hero-description">
+                    I craft clean, modern, and user‑focused digital experiences by blending technical precision with creative storytelling.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Hire Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-avater"><span> </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container section-inner">
+            <div class="section-header">
+                <h2>About Me</h2>
+            </div>
+            <div class="about-content">
+                <p>HELLO eyueal,excited to work with you on my personal Portfolio site! my main goal is to create a clean, modern hub
+                    that showcases my work, resume, and experience to potential clients/employers.
+                </p>
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container section-inner">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>Recent work in development</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Creative Writing Portfolio</h3>
+                    <p>A collection of imaginative novels and short fiction exploring emotional storylines and symbolic themes. Features vivid imagery and narrative-driven poetry.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">read more</a>
+                        <a href="https://github.com/eyueal25/ETHIO-READER.git" target="_blank">GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <h3>Visual Storytelling</h3>
+                    <p>A photography showcase focused on lighting, mood, and color balance. This project demonstrates technical control over exposure and composition to create compellingvisual narratives.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">View Gallery</a>
+                        <a href="" target="_blank">Instagram</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Immersive Web Experience</h3>
+                    <p>A modern, minimalist website built to house digital art and stories. Features smooth transitions, interactive galleries, and a blog for artistic insights.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" target="_blank">GitHub</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills">
+        <div class="container section-inner">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skills-list">
+                <span>HTML5 / CSS</span>
+                <span>JavaScript</span>
+                <span>UI/UX Design</span>
+                <span>Content Writing</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container section-inner">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Let’s collaborate on your next project</p>
+            </div>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input id="name" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" placeholder="Your email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Eyueal Ayalew. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const toggle = document.getElementById('mobileMenuToggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-open');
+            toggle.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
