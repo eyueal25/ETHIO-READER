@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETHIOPIAN RESTUARANT</title>
+    <style>
+    /* Global Reset & Base Styles */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        line-height: 1.6;
+        color: #333;
+        background-color: #fff;
+    }
+
+    /* Header & Navigation */
+    header {
+        background-color: #1a1a1a;
+        color: #fff;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+        color: #f4b41a;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 1.5rem;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+        color: #f4b41a;
+    }
+
+    /* Hero Section */
+    .hero {
+        background: linear-gradient rgba(0,0,0,0.6), rgba(0,0,0,0.6), url('Injera Wtih Doro War.jpgS') center/cover no-repeat;
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        padding: 0 1rem;
+    }
+
+    .btn {
+        display: inline-block;
+        background-color: #e63946;
+        color: #fff;
+        padding: 0.75rem 1.5rem;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+        margin-top: 1rem;
+    }
+
+    .btn:hover {
+        background-color: #c1121f;
+    }
+
+    /* General Section Styling */
+    .section {
+        padding: 3rem 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-size: 2rem;
+        color: #1a1a1a;
+        border-bottom: 3px solid #f4b41a;
+        display: inline-block;
+    }
+
+    #about {
+        text-align: center;
+    }
+
+    #about p {
+        max-width: 700px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+    }
+
+    .gray-bg {
+        background-color: #f9f9f9;
+        text-align: center;
+    }
+
+    /* Menu Grid Layout */
+    .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+        text-align: left;
+    }
+
+    /* Section headings inside the grid */
+    .menu-grid > h2 {
+        grid-column: 1 / -1;
+        margin-top: 2rem;
+        margin-bottom: 0.5rem;
+        text-align: left;
+        border-bottom: 2px solid #e63946;
+    }
+
+    .menu-item {
+        background: #fff;
+        border-radius: 8px;
+        padding: 1.5rem;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .menu-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .menu-item h3 {
+        margin-bottom: 0.5rem;
+        color: #1a1a1a;
+    }
+
+    .menu-item p {
+        font-size: 0.9rem;
+        color: #666;
+        margin-bottom: 1rem;
+    }
+
+    .menu-item img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 1rem;
+    }
+
+    .price {
+        font-weight: bold;
+        color: #e63946;
+        font-size: 1.1rem;
+        align-self: flex-end;
+    }
+
+    /* Contact Section */
+    .contact-info {
+        text-align: center;
+        font-size: 1.1rem;
+        line-height: 2;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1a1a1a;
+        color: #c9bcbc;
+        text-align: center;
+        padding: 1.5rem;
+        margin-top: 2rem;
+    }
+</style>
+    
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo"><h1>ETHIOPIAN RESTUARANT</h1></div>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1></h1>
+        <p></p>
+        <a href="#menu" class="btn">View Menu</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>Welcome to ethiopian restuarant! Founded in 2010, we bring the heart of world to your table with handmade pasta, stone-baked pizzas, and imported fine wines.</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section gray-bg">
+        <h2>Our Menu</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Margherita Pizza</h3>
+                <p>Fresh mozzarella, San Marzano tomatoes, and basil.</p>
+                <img src="Margherita Pizza.jpg" width="140">
+                <span class="price">........1291 birr</span>
+            </div>
+
+            <div class="menu-item">
+                <h3>Spaghetti Carbonara</h3>
+                <p>Guanciale, egg yolk, Pecorino Romano, and black pepar.</p>
+                <img src="Spaghetti Carbonara.jpg">
+                <span class="price">........1200 birr</span>
+            </div>
+
+            <div class="menu-item">
+                <h3>Tacos</h3>
+                <p>soft or crispy tortillas filled with meat,vegatables,and salsa.</p>
+                <img src="tacos.jpg" width="140">
+                <span class="price">........950 birr</span>
+                
+            </div>
+            <div class="menu-item">
+            <h3>Injera With Doro Wat</h3>
+                <p>soft sourdough flatbread served with spicy chicken stew.</p>
+                <img src="Injera with Doro Wat.jpg">
+                <span class="price">........1000 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>cheeseburger</h3>
+                <p>beef,cheese slice,lettuce,tomato slice,onion slice,ketchup</p>
+                <img src="cheeseburger.jpg" width="140">
+                <span class="price">........1500 birr</span>
+                <div class="menu-item">
+                    <h3>Tebse with Injera</h3>
+                    <img src=""
+                    <span class="price">........1250 birr</span>
+                </div>
+                <div class="menu-item">
+                    <h3></h3>
+                </div>
+
+            </div>
+            <h2>breakfast</h2>
+            <div class="menu-item">
+                <h3>Eggs</h3>
+                <img src="eggs.jpg" width="140">
+                <span class="price">........300 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>Full english breakfast</h3>
+                <img src="full english.jpg" width="140">
+                <span class="price">........850 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>pancakes</h3>
+                <img src="pancake.jpg" width="140">
+                <span class="price">........500 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>ethiopian full</h3>
+                <img src="ethiopian ful.jpg" width="140">
+                <span class="price">........500 birr</span>
+            </div>
+            <h2>Juice and soft drink</h2>
+            <div class="menu-item">
+                <h3>Orange Juice</h3>
+                <span class="price">........300 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>Mango Juice</h3>
+                <span class="price">........300 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>Pineapple Juice</h3>
+                <span class="price">........300 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>Avocado Juice</h3>
+                <span class="price">........300 birr</span>
+            </div>
+            <div class="menu-item">
+                <h3>Water</h3>
+                <span class="price">........80</span>
+            </div>
+            <div class="menu-item">
+                <h3>coca cola</h3>
+                <span class="price">........80</span>
+            </div>
+            <div class="menu-item">
+                <h3>sprite</h3>
+                <span class="price">........80</span>
+            </div>
+            <div class="menu-item">
+                <h3>pepsi</h3>
+                <span class="price">........80</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Hours Section -->
+    <section id="contact" class="section">
+        <h2>Visit Us</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> Fyel Bet,Addis Ababa, ET</p>
+            <p><strong>Phone:</strong> 0955744406 </p>
+            <p><strong>Hours:</strong> Tue–Sun: 6:00 AM – 9:00 PM (Mon: Closed)</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ETHIOPIAN RESTUARANT. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
